@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wireframe · Пушистый Контур</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      padding: 20px;
+      line-height: 1.5;
+    }
+    .container { max-width: 1280px; margin: 0 auto; }
+    .section {
+      background: #fff;
+      border: 2px dashed #b8b8b8;
+      padding: 24px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+    }
+    .section__label {
+      font-size: 11px;
+      color: #777;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .box {
+      background: #e0e0e0;
+      border: 1px dashed #aaa;
+      padding: 20px;
+      border-radius: 4px;
+      color: #555;
+      font-size: 14px;
+      text-align: center;
+    }
+    .box--text {
+      background: #ededed;
+      text-align: left;
+      padding: 16px;
+    }
+    .box--image {
+      background: #d4d4d4;
+      min-height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-style: italic;
+      color: #777;
+    }
+    .box--btn {
+      background: #555;
+      color: #fff;
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 700;
+      margin: 0 8px 8px 0;
+    }
+    .box--btn--secondary { background: #fff; color: #555; border: 2px solid #555; }
+    .grid { display: grid; gap: 16px; }
+    .grid-2 { grid-template-columns: 1fr 1fr; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-4 { grid-template-columns: repeat(4, 1fr); }
+    .grid-5 { grid-template-columns: repeat(5, 1fr); }
+    h1 { font-size: 36px; margin-bottom: 12px; }
+    h2 { font-size: 24px; margin-bottom: 12px; }
+    h3 { font-size: 16px; margin-bottom: 8px; font-weight: 700; }
+    .placeholder-text { color: #aaa; }
+    .header-mock {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+      background: #ededed;
+      border-radius: 4px;
+    }
+    .header-mock__nav { color: #888; font-size: 14px; }
+    .badge-mock {
+      display: inline-block;
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      background: #888;
+      color: #fff;
+      text-align: center;
+      line-height: 40px;
+      font-size: 11px;
+      margin: 0 4px;
+      font-weight: 700;
+    }
+    .timeline-mock {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .timeline-item-mock {
+      background: #fff;
+      border: 1px dashed #aaa;
+      padding: 16px;
+      border-radius: 4px;
+      text-align: center;
+    }
+    .timeline-item-mock strong { display: block; font-size: 20px; margin: 4px 0; }
+    .arrow { color: #888; margin: 0 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <h1 style="text-align: center; margin: 20px 0 32px; color: #555;">📐 Wireframe — Пушистый Контур (Главная)</h1>
+    <p style="text-align: center; margin-bottom: 32px; color: #888;">
+      Lo-fi структурный каркас лендинга. Открыть финальный вариант: <code>index.html</code>
+    </p>
+
+    <!-- HEADER -->
+    <div class="section">
+      <div class="section__label">Header (sticky)</div>
+      <div class="header-mock">
+        <div><strong>🐾 LOGO</strong></div>
+        <div class="header-mock__nav">Услуги · Работы · Мастер · Отзывы · Контакты</div>
+        <div>
+          <span class="badge-mock">🏅<br>25</span>
+          <span class="badge-mock">🏅<br>26</span>
+          <span style="margin: 0 8px; font-size: 13px;">📞 phone</span>
+          <span class="box--btn">📅 Записаться</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <div class="section">
+      <div class="section__label">Hero · первый экран</div>
+      <div class="grid grid-2">
+        <div class="box--text">
+          <h1 class="placeholder-text">[H1: Свой грумер на Предпортовой]</h1>
+          <p class="placeholder-text" style="margin-bottom: 16px;">[Lead: Бережный уход за собаками и кошками...]</p>
+          <span class="box--btn">Записаться онлайн</span>
+          <span class="box--btn box--btn--secondary">Посмотреть работы</span>
+          <div style="margin-top: 20px; padding: 12px; background: #f0f0f0; border-radius: 4px; font-size: 13px;">
+            ⭐ 4.8 · 🏅 2025/26 · 🐾 3000+ питомцев
+          </div>
+        </div>
+        <div class="box box--image">[IMAGE: Hero — пудель до/после]</div>
+      </div>
+    </div>
+
+    <!-- AWARDS -->
+    <div class="section">
+      <div class="section__label">Awards · «Воронка» истории мастера</div>
+      <h2 class="placeholder-text" style="text-align: center;">[H2: 4 года признания вокруг одного мастера]</h2>
+      <p class="placeholder-text" style="text-align: center; margin-bottom: 20px;">[Lead]</p>
+      <div class="timeline-mock">
+        <div class="timeline-item-mock">🏅<strong>2023</strong>Груминг Тайм</div>
+        <div class="timeline-item-mock">🏅<strong>2024</strong>Груминг Тайм</div>
+        <div class="timeline-item-mock">🏅<strong>2025</strong>Пушистый Контур</div>
+        <div class="timeline-item-mock">🏅<strong>2026</strong>Пушистый Контур</div>
+      </div>
+      <p style="text-align: center; margin-top: 20px; font-style: italic; color: #888;">[Цитата Екатерины]</p>
+    </div>
+
+    <!-- BENEFITS -->
+    <div class="section">
+      <div class="section__label">Benefits · почему мы (6 карточек)</div>
+      <h2 class="placeholder-text" style="text-align: center; margin-bottom: 20px;">[H2: Почему владельцы возвращаются]</h2>
+      <div class="grid grid-3">
+        <div class="box box--text"><h3>🛡 Безопасность</h3><p class="placeholder-text">[text]</p></div>
+        <div class="box box--text"><h3>💚 Бережно</h3><p class="placeholder-text">[text]</p></div>
+        <div class="box box--text"><h3>✂️ Учимся</h3><p class="placeholder-text">[text]</p></div>
+        <div class="box box--text"><h3>🐾 Опыт</h3><p class="placeholder-text">[text]</p></div>
+        <div class="box box--text"><h3>📸 Фото</h3><p class="placeholder-text">[text]</p></div>
+        <div class="box box--text"><h3>📅 Запись</h3><p class="placeholder-text">[text]</p></div>
+      </div>
+    </div>
+
+    <!-- MASTER -->
+    <div class="section">
+      <div class="section__label">About Master · знакомьтесь, Екатерина</div>
+      <div class="grid grid-2">
+        <div class="box box--image" style="min-height: 320px;">[IMAGE: Портрет Екатерины]</div>
+        <div class="box--text">
+          <h2 class="placeholder-text">[H2: Меня зовут Екатерина Коваленко]</h2>
+          <p class="placeholder-text">[Сторителлинг, 3-4 абзаца]</p>
+          <div style="margin: 16px 0; padding: 16px; background: #e0d4c0; border-left: 4px solid #888;">
+            <em>«Любим животных, а не породы»</em>
+          </div>
+          <span class="box--btn">Записаться к Екатерине</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="section">
+      <div class="section__label">Services · услуги (6 карточек)</div>
+      <h2 class="placeholder-text" style="text-align: center; margin-bottom: 20px;">[H2: Что мы делаем]</h2>
+      <div class="grid grid-3">
+        <div class="box" style="padding: 0;">
+          <div class="box--image" style="border-radius: 4px 4px 0 0;">[фото]</div>
+          <div style="padding: 12px;"><h3>🐶 Собаки мелкие</h3><p class="placeholder-text">от 3000 ₽</p></div>
+        </div>
+        <div class="box" style="padding: 0;">
+          <div class="box--image" style="border-radius: 4px 4px 0 0;">[фото]</div>
+          <div style="padding: 12px;"><h3>🦮 Крупные</h3><p class="placeholder-text">от 5000 ₽</p></div>
+        </div>
+        <div class="box" style="padding: 0;">
+          <div class="box--image" style="border-radius: 4px 4px 0 0;">[фото]</div>
+          <div style="padding: 12px;"><h3>🐕 Гиганты</h3><p class="placeholder-text">от 6000 ₽</p></div>
+        </div>
+        <div class="box" style="padding: 0;">
+          <div class="box--image" style="border-radius: 4px 4px 0 0;">[фото]</div>
+          <div style="padding: 12px;"><h3>🐈 Кошки</h3><p class="placeholder-text">от 3000 ₽</p></div>
+        </div>
+        <div class="box" style="padding: 0;">
+          <div class="box--image" style="border-radius: 4px 4px 0 0;">[фото]</div>
+          <div style="padding: 12px;"><h3>🌬 Линька</h3><p class="placeholder-text">от 2400 ₽</p></div>
+        </div>
+        <div class="box" style="padding: 0;">
+          <div class="box--image" style="border-radius: 4px 4px 0 0;">[фото]</div>
+          <div style="padding: 12px;"><h3>✂️ Гигиена</h3><p class="placeholder-text">от 300 ₽</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="section">
+      <div class="section__label">Gallery · до/после</div>
+      <h2 class="placeholder-text" style="text-align: center; margin-bottom: 20px;">[H2: Реальные клиенты, реальный результат]</h2>
+      <div class="box box--image" style="min-height: 360px;">[ИНТЕРАКТИВНЫЙ СЛАЙДЕР: до/после со шторкой]</div>
+      <div style="text-align: center; margin-top: 20px;">
+        <span class="box--btn">Хотите так же? — Записаться</span>
+      </div>
+    </div>
+
+    <!-- MANIFESTO -->
+    <div class="section">
+      <div class="section__label">Manifesto · эмоциональный пик</div>
+      <div class="box" style="text-align: center; padding: 48px 24px; background: #e0d4c0;">
+        <h1 style="font-style: italic;">«Любим животных, а не породы»</h1>
+        <p class="placeholder-text" style="margin-top: 16px;">[Короткий манифест]</p>
+      </div>
+    </div>
+
+    <!-- PROCESS -->
+    <div class="section">
+      <div class="section__label">Process · как проходит визит (5 шагов)</div>
+      <div class="grid grid-5">
+        <div class="box"><strong>① Запись</strong><br><span class="placeholder-text">[text]</span></div>
+        <div class="box"><strong>② Встреча</strong><br><span class="placeholder-text">[text]</span></div>
+        <div class="box"><strong>③ Уход</strong><br><span class="placeholder-text">[text]</span></div>
+        <div class="box"><strong>④ Фото</strong><br><span class="placeholder-text">[text]</span></div>
+        <div class="box"><strong>⑤ Снова</strong><br><span class="placeholder-text">[text]</span></div>
+      </div>
+    </div>
+
+    <!-- CATS -->
+    <div class="section">
+      <div class="section__label">Cats · отдельный сегмент</div>
+      <div class="grid grid-2">
+        <div class="box box--image" style="min-height: 280px;">[IMAGE: мейн-кун]</div>
+        <div class="box--text">
+          <h2 class="placeholder-text">[H2: Кошки — это отдельная любовь]</h2>
+          <p class="placeholder-text">[text]</p>
+          <ul style="margin: 16px 0;" class="placeholder-text">
+            <li>✓ Экспресс-линька</li>
+            <li>✓ Гигиена</li>
+            <li>✓ Стрижка под пуму</li>
+            <li>✓ Удаление колтунов</li>
+          </ul>
+          <span class="box--btn">🐈 Записать кошку</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- REVIEWS -->
+    <div class="section">
+      <div class="section__label">Reviews · отзывы (4 карточки)</div>
+      <h2 class="placeholder-text" style="text-align: center; margin-bottom: 20px;">[H2: Что говорят клиенты]</h2>
+      <div class="grid grid-4">
+        <div class="box box--text">★★★★★<br><span class="placeholder-text">[text Мультик]</span></div>
+        <div class="box box--text">★★★★★<br><span class="placeholder-text">[text Бруно]</span></div>
+        <div class="box box--text">★★★★★<br><span class="placeholder-text">[text Лора]</span></div>
+        <div class="box box--text">★★★★★<br><span class="placeholder-text">[text Бегемот]</span></div>
+      </div>
+      <div style="text-align: center; margin-top: 20px;">
+        <span class="box--btn box--btn--secondary">Все на Я.Картах</span>
+        <span class="box--btn box--btn--secondary">2ГИС</span>
+      </div>
+    </div>
+
+    <!-- SAFETY -->
+    <div class="section">
+      <div class="section__label">Safety · безопасность (6 пунктов)</div>
+      <h2 class="placeholder-text" style="text-align: center; margin-bottom: 20px;">[H2: Что мы делаем для безопасности]</h2>
+      <div class="grid grid-3">
+        <div class="box box--text">🧼 [text]</div>
+        <div class="box box--text">🌿 [text]</div>
+        <div class="box box--text">🐾 [text]</div>
+        <div class="box box--text">🚫 [text]</div>
+        <div class="box box--text">📸 [text]</div>
+        <div class="box box--text">🧴 [text]</div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="section">
+      <div class="section__label">FAQ · accordion (6+ вопросов)</div>
+      <h2 class="placeholder-text" style="text-align: center; margin-bottom: 20px;">[H2: Часто спрашивают]</h2>
+      <div class="box--text" style="border-bottom: 1px solid #ccc;">▼ <strong>Сколько по времени?</strong><br><span class="placeholder-text">[ответ открыт по умолчанию]</span></div>
+      <div class="box--text" style="border-bottom: 1px solid #ccc;">▶ <strong>Что, если боится?</strong></div>
+      <div class="box--text" style="border-bottom: 1px solid #ccc;">▶ <strong>Можно ли присутствовать?</strong></div>
+      <div class="box--text" style="border-bottom: 1px solid #ccc;">▶ <strong>Как подготовить щенка?</strong></div>
+      <div class="box--text" style="border-bottom: 1px solid #ccc;">▶ <strong>Что, если в другом салоне сделали не так?</strong></div>
+      <div class="box--text">▶ <strong>Как часто водить?</strong></div>
+    </div>
+
+    <!-- OFFERS -->
+    <div class="section">
+      <div class="section__label">Offers · акции (6 карточек)</div>
+      <h2 class="placeholder-text" style="text-align: center; margin-bottom: 20px;">[H2: Приятные мелочи]</h2>
+      <div class="grid grid-3">
+        <div class="box box--text">🎁 <strong>Первый визит — когти</strong><br><span class="placeholder-text">[text]</span></div>
+        <div class="box box--text">🐶 <strong>Щенкам -15%</strong><br><span class="placeholder-text">[text]</span></div>
+        <div class="box box--text">🩺 <strong>Бесплатный осмотр</strong><br><span class="placeholder-text">[text]</span></div>
+        <div class="box box--text">🚗 <strong>Издалека — подарок</strong><br><span class="placeholder-text">[text]</span></div>
+        <div class="box box--text">👯 <strong>Привёл друга</strong><br><span class="placeholder-text">[text]</span></div>
+        <div class="box box--text">🏆 <strong>Пакет заводчика</strong><br><span class="placeholder-text">[text]</span></div>
+      </div>
+    </div>
+
+    <!-- LOCATION -->
+    <div class="section">
+      <div class="section__label">Location · где найти + Я.Карта</div>
+      <h2 class="placeholder-text" style="text-align: center; margin-bottom: 20px;">[H2: Мы на 1-й Предпортовой]</h2>
+      <div class="grid grid-2">
+        <div class="box box--image" style="min-height: 320px;">[INTERACTIVE Я.КАРТА]</div>
+        <div class="box--text">
+          <h3>📍 Адрес</h3>
+          <p class="placeholder-text">1-й Предпортовый проезд, 14</p>
+          <h3 style="margin-top: 16px;">🚇 Метро</h3>
+          <p class="placeholder-text">Московская / Звёздная</p>
+          <h3 style="margin-top: 16px;">🏅 Награды</h3>
+          <p class="placeholder-text">4 года Хорошее место</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FINAL CTA -->
+    <div class="section">
+      <div class="section__label">Final CTA · финальный призыв</div>
+      <div class="box" style="background: #555; color: #fff; text-align: center; padding: 48px 24px;">
+        <h1 style="color: #fff;">[Подарите питомцу заботу]</h1>
+        <p style="color: #ccc; margin: 16px 0;">[Запишитесь онлайн...]</p>
+        <span class="box--btn" style="background: #fff; color: #555; padding: 18px 32px; font-size: 16px;">📅 Записаться онлайн</span>
+        <div style="margin-top: 20px; color: #aaa;">[WA] [TG] [VK] [Max]</div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="section">
+      <div class="section__label">Footer</div>
+      <div class="box--text" style="background: #333; color: #ccc; padding: 32px;">
+        <div class="grid grid-4">
+          <div><strong>Бренд</strong><br><span class="placeholder-text">[описание]</span></div>
+          <div><strong>Услуги</strong><br><span class="placeholder-text">[список]</span></div>
+          <div><strong>О нас</strong><br><span class="placeholder-text">[ссылки]</span></div>
+          <div><strong>Соцсети</strong><br><span class="placeholder-text">TG · VK · Max</span></div>
+        </div>
+        <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #555; font-size: 12px;">
+          © 2026 Пушистый Контур · ИП · Политика
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align: center; padding: 40px 0; color: #888; font-size: 14px;">
+      💡 Это lo-fi wireframe. <a href="index.html" style="color: #555;">Открыть прототип с дизайном →</a>
+    </div>
+
+  </div>
+</body>
+</html>
